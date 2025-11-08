@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>ãÏÑÓÉ ÇáØÑíİ | Şíã ææáÇÁ</title>
+  <style>
+    body { font-family: 'Arial'; direction: rtl; background-color: #f9f9f9; margin: 0; padding: 0; }
+    header { background-color: #004b3f; color: white; padding: 20px; text-align: center; }
+    main { padding: 30px; max-width: 800px; margin: auto; background-color: white; box-shadow: 0 0 10px #ccc; border-radius: 10px; }
+    h1, h2 { color: #004b3f; }
+    ul { line-height: 1.8; }
+    .question-box { margin-top: 30px; }
+    input, button { padding: 10px; font-size: 16px; margin-top: 10px; width: 100%; box-sizing: border-box; }
+    button { background-color: #007bff; color: white; border: none; border-radius: 5px; cursor: pointer; }
+    button:hover { background-color: #0056b3; }
+    .answer { margin-top: 15px; background-color: #eef; padding: 15px; border-radius: 5px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>ãÏÑÓÉ ÇáØÑíİ | Şíã ææáÇÁ</h1>
+ÇÚÏ Ğßí ÊÑÈæí æãõáåã</p>
+  </header>
+
+  <main>
+    <h2>ÊÚÑíİ ÇáãÈÇÏÑÉ</h2>
+    <p>ãÈÇÏÑÉ "Şíã ææáÇÁ" ÊåÏİ Åáì ÊÚÒíÒ ÇáŞíã ÇáæØäíÉ áÏì ØÇáÈÇÊ ÇáÕİ ÇáÓÇÈÚ Åáì ÇáÚÇÔÑ¡ ãä ÎáÇá ãÍÊæì ÊİÇÚáí íÑßÒ Úáì ÍŞæŞ ÇáØİá¡ åæÇíÇÊ ÇáØÇáÈÇÊ¡ ÇáÊÑÇË ÇáÚõãÇäí¡ æÇáÔÎÕíÇÊ ÇáãÄËÑÉ İí ÊÇÑíÎ ÇáÓáØäÉ.</p>
+
+    <h2>ãÍÇæÑ ÇáãÓÇÚÏ ÇáĞßí</h2>
+    <ul>
+      <li><strong>ÍŞæŞ ÇáØİá æŞÇäæä ÇáØİá:</strong> ÊÚÑíİ ãÈÓØ æãÔæŞ¡ æÑÈØ ÈÇáŞÇäæä ÇáÚõãÇäí.</li>
+      <li><strong>åæÇíÇÊ ÇáØÇáÈÇÊ:</strong> ÊÔÌíÚ ÇáÊÚÈíÑ æÑÈØ ÇáåæÇíÇÊ ÈÎÏãÉ ÇáæØä.</li>
+      <li><strong>ÊÑÇË ÓáØäÉ ÚãÇä:</strong> ÓÑÏ ŞÕÕí ããÊÚ Úä ÇááÈÇÓ¡ Çáİäæä¡ ÇáÍÑİ¡ æÇáãæÇŞÚ ÇáÊÇÑíÎíÉ.</li>
+      <li><strong>ŞÏæÊí ÇáÚõãÇäíÉ:</strong> ÚÑÖ ÕæÑ æÓíÑ ÔÎÕíÇÊ ÚõãÇäíÉ ãÄËÑÉ.</li>
+      <li><strong>ÓíÑ ÇáÓáÇØíä:</strong> ÇÓÊßÔÇİ ŞÕÕ ÇáŞíÇÏÉ ÇáÍßíãÉ İí ÇáÓáØäÉ.</li>
+      <li><strong>ÇÎÊÈÇÑ ÊİÇÚáí:</strong> ÊŞííã ÈÓíØ íãäÍ ÔåÇÏÉ ÈÚÏ ÇáÅäÌÇÒ.</li>
+    </ul>
+
+    <h2>ÇÓÃá ÍßãÉ</h2>
+    <div class="question-box">
+      <label for="question">ÇßÊÈí ÓÄÇáß åäÇ:</label>
+      <input type="text" id="question" placeholder="ãËÇá: ãÇ åí ÍŞæŞ ÇáØİá¿">
+      <button onclick="showAnswer()">ÅÑÓÇá</button>
+      <div id="answer" class="answer" style="display:none;"></div>
+    </div>
+  </main>
+
+  <script>
+    function showAnswer() {
+      const question = document.getElementById('question').value.trim();
+      const answerBox = document.getElementById('answer');
+      if (question === "") {
+        answerBox.innerText = "íÑÌì ßÊÇÈÉ ÓÄÇá ÃæáÇğ.";
+      } else {
+        // ÑÏ ËÇÈÊ ßãËÇá
+        answerBox.innerText = "ÔßÑğÇ áÓÄÇáß! ÍŞæŞ ÇáØİá İí ÓáØäÉ ÚãÇä ÊÔãá ÇáÊÚáíã¡ ÇáÑÚÇíÉ¡ æÇááÚÈ¡ æåí ãÖãæäÉ ÈÇáŞÇäæä.";
+      }
+      answerBox.style.display = "block";
+    }
+  </script>
+</body>
+</html>
+
+
+
